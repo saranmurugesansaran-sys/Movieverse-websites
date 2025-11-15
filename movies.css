@@ -1,0 +1,494 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'poppins';  
+}
+.first{
+background-image: url(movie-background-collage.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+height: 850px;
+width: 100%;
+position: relative;
+}
+.second{
+    display: flex;
+    gap: 2px;
+    height: 100px;
+    width: 100%;
+    background-color: rgba(255,255,255,0.2);
+    margin-top: 5px;
+}
+.head{
+    color:white;
+    margin-left: 30px;
+    font-weight: bolder;
+    font-size: 65pt;
+    text-shadow: 2px 2px 2px white;
+
+}
+select{
+    margin-left: 70px;
+    height: 40px;
+    width: 300px;
+    background: transparent;
+    margin-top:40px ;
+    font-family: 'poppins';
+    font-size: larger;
+    color: white;
+    border-radius: 10px 10px 10px 10px;
+    padding-left: 30px;
+}
+option{
+    color: white;
+    color: black;
+}
+ i{
+    color:white;
+    position: absolute;
+    margin-top: 53px;
+    margin-left:540px ;
+ }
+
+ a{
+    margin-left: 100px;
+    margin-top:50px ;
+    font-family: 'poppins';
+    color: white;
+} 
+.second button{
+    height: 50px;
+    width: 100px;
+    margin-top:30px ;
+    margin-left: 1300px;
+    border-radius: 10px 10px 10px 10px;
+    color: white;
+    font-size: larger;
+    background: transparent;
+    font-weight: bold;
+    position:absolute;
+ }
+ .second button:hover{
+    background-color: white;
+    color: black;
+}
+.pop{
+    display: none;               /* hidden initially */
+    position: fixed;             /* show on top of full page */
+    top: 0;
+    left: 0;
+     width: 100%;
+    height: 100%; 
+    background: rgba(0,0,0,0.5); /* dim background */
+    backdrop-filter: blur(4px);  /* blur effect */
+    z-index: 9999;
+
+    /* center popup box */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pop form, .pop div{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 350px;
+    height: 350px;
+    text-align: center;
+}
+.btn1{
+    height:40px;
+    width: 200px;
+    margin-top:20px;
+    border-radius:10px;
+    font-size: larger;
+    background-color: black;
+    color: white;
+}
+.btn2{
+    height:30px;
+    width:200px;
+    margin-top:20px;
+    border-radius:10px;
+    font-size: larger;
+    background-color: green;
+    color: white;
+}
+.input1{
+    margin-top: 10px;
+    margin-left:10px ;
+    height: 30px;
+    width: 230px;
+    background: transparent;
+    color: black;
+    font-size: large;
+    padding-left:50px ;
+    border-radius: 10px 10px 10px 10px;
+}
+.input2{
+    margin-top: 15px;
+    margin-left:10px ;
+    height: 30px;
+    width: 230px;
+    background: transparent;
+    color: black;
+    font-size: large;
+    padding-left:50px ;
+    border-radius: 10px 10px 10px 10px;
+}
+.para{
+position:absolute;
+margin-left:400px;
+margin-top:70px;
+}
+
+.para h1{
+    color: white;
+    font-size: 5pc;
+    font-weight: bolder;
+    text-shadow: 2px 2px orange;
+}
+.para h2{
+    color: white;
+    font-size: 5pc;
+    font-weight: bolder;
+    margin-left: 45px;
+    text-shadow: 2px 2px orange;
+
+}
+.para h6{
+    color: white;
+    font-size: large;
+    font-weight: bolder;
+    margin-left: 150px;
+    text-shadow: 1px 1px orange;
+}
+.para p{
+    color: white;
+    font-size: large;
+    font-weight: bolder;
+    margin-left: 10px;
+    text-shadow: 1px 1px orange;
+}
+.para button{
+    margin-left:200px ;
+    margin-top: 30px;
+    height: 50px;
+    width: 200px;
+    cursor: pointer;
+    font-size: x-large;
+    border-radius: 10px 10px 10px 10px;
+    font-family: "poppins";
+    font-weight: bolder;
+    cursor: pointer;
+}
+.stage{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    position:relative;
+    background-color: aqua
+}
+.tool i{
+    font-size: 35pt;
+    margin-left: 3px;
+    margin-bottom: 4px;
+    color: rgba(0, 255, 255, 0.574);
+}
+.tool{
+    margin-left: 60px;
+   
+}
+.tool p{
+    font-weight: bold;
+    text-align: left;
+    word-spacing: 0px;
+    margin-top: 90px;
+    text-decoration: underline;
+    line-height:1.5;
+    color: blue;
+    justify-content: flex-start;
+    
+}
+.tool1{
+    margin-top: 10px;
+    position: absolute;
+
+    
+}
+.tool1 i{
+    color:grey;
+    font-size: 35pt;
+    margin-right: 40px;
+    
+}
+.tool1 p{
+    margin-left: 530px;
+    font-weight: bold;
+    text-align: left;
+    word-spacing: 0px;
+    margin-top: 100px;
+    text-decoration: underline;
+    line-height:1.5;
+    margin-bottom: 10px;
+    color: blue;
+}
+.tool2 i{
+    font-size: 35pt;
+    color:grey  ;
+    margin-right: 20px;
+}
+.tool2 p{
+    font-weight: bold;
+    text-align: left;
+    word-spacing: 0px;
+    margin-top: 100px;
+    text-decoration: underline;
+    line-height:1.5;
+    margin-bottom: 10px;
+    color: blue;
+    margin-left: 500px;
+}
+.third{
+    height: 300px;
+    width: 100%;
+    display: flex;
+}
+.third img{
+    height: 400px;
+    width: 400px;
+    margin-left: 70px;
+}
+
+
+.fit{
+  margin-left: 700px;
+  color: blueviolet;
+  font-size: 40px;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 300px;
+  position: absolute;
+  animation: slideFade 2s ease-out forwards;
+}
+
+@keyframes slideFade {
+  from{
+    transform: translateY(-50px);
+  
+  }
+}
+.poster{
+    height: 600px;
+    width:100%;
+}
+.foot{
+    height: 500px;
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.837);
+    display: flex;
+}
+.foot h1{
+     color:white;
+    margin-left: 30px;
+    font-weight: bolder;
+    font-size: 65pt;
+    text-shadow: 2px 2px 2px white;
+    margin-top: 50px;
+
+}
+.foot h6{
+    margin-left: 80px;
+    font-size: x-large;
+    color: yellowgreen;
+
+}
+.foot a{
+    color: grey;
+}
+.image .scroll-section:hover{
+    transform: none;
+
+
+}
+ 
+.scroll-section {
+    padding: 20px;
+    margin-top: 50px;
+}
+.scroll-section h2{
+    margin-top: 20px;
+}
+
+
+
+.image-scroll {
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.image-scroll img {
+    width: 250px;
+    height: 350px;
+    margin: 0 20px;
+    border-radius: 10px;
+    display: inline-block;
+    animation: slide 18s linear infinite;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+/* ------------------ Responsive Design ------------------ */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+    .second {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+        position: relative;
+    }
+
+    .second button {
+        position: static;
+        margin: 10px auto;
+    }
+
+    i {
+        position: static;
+        margin: 10px 0;
+    }
+
+    .para {
+        margin-left: 50px;
+        margin-top: 40px;
+    }
+
+    .para h1, .para h2 {
+        font-size: 40px;
+    }
+
+    .stage {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .tool, .tool1, .tool2 {
+        position: static;
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .third {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .third img {
+        width: 250px;
+        height: 250px;
+        margin: 20px auto;
+    }
+
+    .fit {
+        position: static;
+        margin: 20px auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .second {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .head {
+        font-size: 30pt;
+        margin-left: 0;
+    }
+
+    select {
+        width: 90%;
+        margin-left: 0;
+    }
+
+    a {
+        margin-left: 0;
+    }
+
+    .para {
+        width: 90%;
+        margin-left: 10px;
+        margin-top: 20px;
+    }
+
+    .para h1, .para h2 {
+        font-size: 28px;
+    }
+
+    .para button {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .image-scroll img {
+        width: 150px;
+        height: 200px;
+        margin: 0 10px;
+    }
+
+    .stage {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+    }
+
+    .tool, .tool1, .tool2 {
+        margin: 10px 0;
+        text-align: center;
+        position: static;
+    }
+
+    .third {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .fit {
+        margin-top: 20px;
+        position: static;
+    }
+
+    .foot {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+    
+
+
+
+
+    
+    
+
+

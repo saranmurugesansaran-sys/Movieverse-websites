@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="movies.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+  <body>
+ <header>
+ <div class="first">
+    <div class="second">
+   <h1 class="head">MovieVerse</h1>
+   <i class="fa-solid fa-magnifying-glass"></i>
+   <select  name="" id="">
+    <option value="">All</option>
+    <option value="">Movies</option>
+    <option value="">TV</option>
+    <option value="">Live TV</option>
+    <option value="">People</option>
+</select>
+   <a   href="">FreeMovies&Tv</a>
+   <a   href="">Live TV</a>
+   <button class="bill" onclick="show()">Sign in</button>
+   </div>
+      <div id="pick" class="pop">
+  <div>
+    <input id="prim" class="input1" type="text" placeholder="Enter your email"><br><br>
+    <input id="demo" class="input2" type="text" placeholder="Enter a strong password"><br>
+    <button class="btn1" type="button"  onclick="popin()">Create Account</button><br>
+    <button class="btn2" onclick="hide()">Close</button>
+  </div>
+</div>
+
+<div  class="para">
+    <h1 >unlimted movies,Tv</h1>
+    <h2 >shows and more </h2>
+    <h6 >starts at rs149.cancel at any time.</h6>
+    <p >Ready to watch? Enter your email to create or restart your membership.</p>
+<button id="prev" class="prev" >Get premium></button>
+</div>
+</div>
+</header>
+<div class="image-scroll-section">
+    <h2>MovieVerse movies</h2>
+    <div class="image-scroll">
+        <img src="TheConjuring.jpg" alt="">
+        <img src="mersal.jpg" alt="">
+        <img src="devil.jpg" alt="">
+        <img src="pichaikaaran.jpg" alt="">
+        <img src="thalaivar.jpg" alt="">
+        <img src="kanna.jpg" alt="">
+       </div>
+</div>
+<div style="display: flex;" class="stage">
+    <div class="tool">
+    <i class="fa-solid fa-earth-americas" style="color: #B197FC;"></i><br>
+    <p>Works WorldWide <br>No other free streaming service delivers  more countries worldwide.</p> 
+   </div> 
+   <div class="tool1">
+    <i class="fa-solid fa-file"></i>
+    <p>Free streaming service delivers more countries worldwide.</p>
+   </div>
+   <div class="tool2">
+   <i class="fa-solid fa-piggy-bank"></i>
+    <p>Always 100% Free Welcome to instant gratification at its best
+   </div>
+</div>
+<div class="third">
+    <img src="sathiya.webp" alt="">
+   <p><b style="font-size: 30pt;font-family: 'poppins';">It has never been easier to watch free movies online</b><br><br>
+   <span style="font-family: 'poppins';font-size: x-large;">Once you register for a free account with movie verse,<br> we’ll keep your place from screen to screen as long as<br>you’re signed in. No matter what device you choose,<br> your free movies will pick up where you left off with ease.</p></span>
+<div class="fit">
+            <h5>ENJOY WITH MOVIEVERSE</h5>
+        </div>
+</div>
+ <section class="scroll-section">
+    <h2>Movieverse Movies</h2>
+    <div class="image-scroll">
+        <img src="ponniyin.webp">
+        <img src="eeshwaran.jpg">
+        <img src="kantara.avif">
+        <img src="monkey.jpg">
+        <img src="aram.jpg">
+        <img src="dude.jpg" alt="">
+</div>
+</section>
+<footer>
+<div  class="foot">
+    <h1 class="head">MovieVerse</h1>
+    <div>
+    <h6>company</h6>
+    <a href="">About</a><br><br>
+    <a href="">Careers</a><br><br>
+    <a href="">Our Culture</a><br><br>
+    <a href="">Giving</a><br><br>
+    <a href="">Partners</a><br><br>
+    <a href="">News</a><br><br>
+    <a href="">Plex Gear</a><br><br>
+    <a href="">The plex Blog</a><br><br>
+    <a href="">advertise with Us</a><br><br>
+    <h6> Go premium</h6>
+    <a href="">Plans</a>
+    <a href="">Movievieverseamp</a>
+    <a href="">Movieverselab</a>
+    <a href="">Get Perks</a><br><br>
+    <h6>Downloads</h6>
+    <a href="">Movieverse Media Sever</a>
+    <a href="">Movieverse</a>
+    <a href="">Movieverseamp</a>
+    <a href="">Movieverse photos</a>
+</div>
+</div>
+</footer>
+<script>
+    function show(){
+        document.getElementById("pick").style.display="block"
+    }
+    function hide(){
+        document.getElementById("pick").style.display="none"
+    }
+    function popin()
+    {
+        const a=document.getElementById("prim").value;
+        const b=document.getElementById("demo").value;
+        
+    if(a===""|| b==="")
+    {
+
+        alert("not created!please check both inputs")
+    }
+    const email=/^[^\s@]+@[^\s@]+\.[^\s@]+$/
+    if(!email.test(a))
+    {
+        alert("Invalid email format! Please enter a valid email address.")
+    }
+    else if (b.length < 6) {
+           alert("Password too short! It should be at least 6 characters.")
+    }
+    else
+    {
+        alert("created sucessfully")
+    }
+}
+ </script>
+</body>
+</html>
